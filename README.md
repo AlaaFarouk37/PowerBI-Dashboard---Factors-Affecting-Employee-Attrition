@@ -1,5 +1,5 @@
-# PowerBI-Dashboard---Factors-Affecting-Employee-Attrition
-HR Attrition Dashboard Analyzing Factors Behind Employee Attrition.
+# PowerBI Dashboard: Factors-Affecting-Employee-Attrition
+![Dashboard Preview](Dashboard%20Preview.png)
 
 Tools I used: Power BI, Power Query, DAX Measures
 
